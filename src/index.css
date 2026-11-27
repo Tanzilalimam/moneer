@@ -6,7 +6,19 @@
   font-family: lato;
 }
 
+@theme{
+  --color-nav1: #141778;
+  --color-pink1: #ff357d;
+  --color-orange1: #ff6f33;
+  --color-blue1: #2a2aff;
+  --color-purple1: #550096;
+}
+
 .container{
   margin: 0 auto;
-  max-width: 1613px;
+  max-width: 1110px;
+}
+
+.trans{
+  transition: all linear .3s;
 }
