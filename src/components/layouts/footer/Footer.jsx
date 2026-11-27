@@ -1,4 +1,6 @@
 import Info from "./Info"
+import FootData from "./FootData"
+import News from "./News"
 
 const Footer = function(){
 
@@ -7,6 +9,8 @@ const Footer = function(){
             <div className="container">
                 <div className="flex justify-between items-center">
                   <Info></Info>  
+                  <FootData></FootData>
+                  <News></News>
                 </div>
             </div>
         </section>
