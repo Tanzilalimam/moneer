@@ -7,12 +7,12 @@ const FootData = function(){
         <>
         <div className="flex flex-col items-start gap-5">
         <h4 className="text-white text-2xl font-bold tracking-[.08px] capitalize">company</h4>
-        <ul className="flex flex-col items-start gap-4.5">
+        <ul className="flex flex-col items-start gap-3.5">
             {
                 dummyData.footData.map((item)=>{
                     return(
                         <NavLink to={item.url}>
-                            <li key={item.id} className="text-white font-bold leading-6.25 tracking-[.7px] capitalize">- {item.label}</li>
+                            <li key={item.id} className="text-white font-semibold leading-6.25 tracking-[.7px] capitalize">- {item.label}</li>
                         </NavLink>
                     )
                 })

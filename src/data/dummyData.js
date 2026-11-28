@@ -62,6 +62,26 @@ footData: [
         label: 'contact us',
         url: '/contact'
     },
+],
+recentNews: [
+    {
+        id: 1,
+        title: 'Crypto PR: The good, the bad and the shoddy',
+        date: 'Published on: June 10, 2021',
+        url: '/'
+    },
+    {
+        id: 2,
+        title: 'How to build an exemplary crypto exchange…',
+        date: 'Published on: June 08, 2021',
+        url: '/'
+    },
+    {
+        id: 3,
+        title: 'Ethereum’s Ist Hard Fork, Important Updates…',
+        date: 'Published on: June 06, 2021',
+        url: '/'
+    },
 ]
 }
 
