@@ -1,8 +1,9 @@
+import Banner from "../../components/pages/home/Banner"
 
 const HomeIndex = function(){
     return(
         <>
-        home page
+        <Banner></Banner>
         </>
     )
 }

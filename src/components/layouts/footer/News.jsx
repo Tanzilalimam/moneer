@@ -11,7 +11,7 @@ const News = function(){
             {
                 dummyData.recentNews.map((item)=>{
                     return(
-                        <NavLink to={item.url} className='pb-3 border-b border-b-white'>
+                        <NavLink to={item.url} className='mb-1 pb-3 border-b border-b-white'>
                             <li key={item.id} className="text-white font-monts font-semibold leading-5.75 tracking-[.53px] capitalize"> {item.title}</li>
                             <span className="py-3.25 text-grey1 text-sm font-lato font-bold">{item.date}</span>
                         </NavLink>

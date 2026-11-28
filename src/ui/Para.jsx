@@ -2,7 +2,7 @@
 const Para = function({className, text}){
     
     return(
-        <p className={`${className} text-white leading-7`}>{text}</p>
+        <p className={`${className} text-white font-lato leading-7`}>{text}</p>
     )
 }
 

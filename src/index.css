@@ -2,10 +2,6 @@
 
 @import "tailwindcss";
 
-/* *{
-  font-family: Montserrat;
-} */
-
 @theme{
   --color-nav1: #141778;
   --color-pink1: #ff357d;
