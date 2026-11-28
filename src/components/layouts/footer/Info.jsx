@@ -13,11 +13,11 @@ const Info = function(){
                         <Para className='w-71.25' text='Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin commodo'></Para>
                         <div className="flex items-center gap-4">
                             <FaEnvelope className="text-orange1 font-black"/>
-                            <span className="text-white font-lato tracking-[.7px]">(+1) 123-123-123</span>
+                            <span className="text-white font-lato tracking-[.7px]">monnersupport@email.com</span>
                         </div>
                         <div className="flex items-center gap-4">
                             <FaPhone className="text-orange1 font-black"/>
-                            <span className="text-white font-lato tracking-[.7px]">monnersupport@email.com</span>
+                            <span className="text-white font-lato tracking-[.7px]">(+1) 123-123-123</span>
                         </div>
                         <div className="flex items-start gap-4">
                             <FaLocationDot className="mt-1.5 text-orange1 font-lato font-semibold"/>
