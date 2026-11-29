@@ -19,9 +19,22 @@
 
 .container{
   margin: 0 auto;
-  max-width: 1110px;
+  max-width: 1320px;
 }
 
 .trans{
   transition: all linear .3s;
+}
+
+.bannner{
+  height: 120vh;
+  width: 100vw;
+  background: url(./assets/img/heroimg.png);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: -5.9%;
+  left: 0;
+  z-index: -1;
 }
