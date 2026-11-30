@@ -5,7 +5,6 @@ const targetDate = new Date("2027-01-15T00:00:00").getTime();
 const Countdown = function(){
 let calculateTime = function(){
     const difference = targetDate - Date.now();
-    console.log(difference);
     if(difference <= 0){
         return{
             days: 0,

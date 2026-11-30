@@ -6,6 +6,7 @@
   --color-nav1: #141778;
   --color-pink1: #ff357d;
   --color-orange1: #ff6f33;
+  --color-orange2: #ff5851;
   --color-black1: #000619;
   --color-blue1: #2a2aff;
   --color-blue2: #5f5fff;
@@ -37,6 +38,18 @@
   background-repeat: no-repeat;
   position: absolute;
   top: -6.5%;
+  left: 0;
+  z-index: -1;
+}
+.bg3{
+  height: 100%;
+  width: 100vw;
+  background: url(./assets/img/bg3.png);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 0;
   left: 0;
   z-index: -1;
 }

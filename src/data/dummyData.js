@@ -1,4 +1,4 @@
-import { FaCoins } from "react-icons/fa";
+import { FaCoins, FaLightbulb, FaUserShield } from "react-icons/fa";
 
 
 const dummyData = {
@@ -95,15 +95,32 @@ feature: [
     },
     {
         id: 2,
-        icon: FaCoins,
+        icon: FaLightbulb,
         title: 'Transactions made easy with app use',
         label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
     },
     {
         id: 3,
-        icon: FaCoins,
+        icon: FaUserShield,
         title: 'The most secured currency ever',
         label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+],
+infoCounter: [
+    {
+        id: 1,
+        title: '200M+',
+        label: 'Token launches'
+    },
+    {
+        id: 2,
+        title: '100%',
+        label: 'Instant but-in'
+    },
+    {
+        id: 3,
+        title: '24/7',
+        label: 'Market places'
     },
 ],
 }
