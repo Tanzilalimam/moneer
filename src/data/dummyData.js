@@ -82,7 +82,7 @@ recentNews: [
         date: 'Published on: June 06, 2021',
         url: '/'
     },
-]
+],
 }
 
 export default dummyData

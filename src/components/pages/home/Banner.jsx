@@ -7,7 +7,7 @@ const Banner = function(){
 
     return(
         <section className="my-0 relative">
-            <div className="w-full min-h-screen overflow-scroll bannner">
+            <div className="w-full bannner">
             </div>
             <div className="container">
                 <div className="w-full h-[110vh] flex justify-between items-start">
