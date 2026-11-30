@@ -1,3 +1,6 @@
+import { FaCoins } from "react-icons/fa";
+
+
 const dummyData = {
 navData: [
     {
@@ -81,6 +84,26 @@ recentNews: [
         title: 'Ethereum’s Ist Hard Fork, Important Updates…',
         date: 'Published on: June 06, 2021',
         url: '/'
+    },
+],
+feature: [
+    {
+        id: 1,
+        icon: FaCoins,
+        title: 'Converts well, receive more',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 2,
+        icon: FaCoins,
+        title: 'Transactions made easy with app use',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 3,
+        icon: FaCoins,
+        title: 'The most secured currency ever',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
     },
 ],
 }
