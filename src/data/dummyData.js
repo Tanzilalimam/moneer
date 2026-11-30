@@ -123,6 +123,23 @@ infoCounter: [
         label: 'Market places'
     },
 ],
+infoChart: [
+    {
+        id: 1,
+        label: 'secure paid',
+        price: '150k'
+    },
+    {
+        id: 2,
+        label: 'crowd funding',
+        price: '450k'
+    },
+    {
+        id: 3,
+        label: "verified ICO's",
+        price: '20k'
+    },
+],
 }
 
 export default dummyData

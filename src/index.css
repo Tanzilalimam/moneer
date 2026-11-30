@@ -16,6 +16,9 @@
   --color-grey1: #aeadad;
   --color-grey2: #c9b5e5;
   --color-grey3: #727272;
+  --color-white1: #e9e9e9;
+  --color-white2: #d9d9d9;
+  --color-white3: #f2f2ff;
   --font-lato: lato;
   --font-monts: Montserrat;
 }
@@ -52,4 +55,12 @@
   top: 0;
   left: 0;
   z-index: -1;
+}
+.bg4{
+  height: 100%;
+  width: 100%;
+  background: url(./assets/img/infochart.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
