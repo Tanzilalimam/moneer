@@ -186,7 +186,7 @@ faqTab: [
         tabContent:[
             {
                 id: 1,
-                label: 'What is cryptocurrency? A guide for beginners',
+                label: 'What is cryptocurrency? A guide for security',
                 text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
             },
             {
@@ -224,7 +224,7 @@ faqTab: [
         tabContent:[
             {
                 id: 1,
-                label: 'What is cryptocurrency? A guide for beginners',
+                label: 'What is cryptocurrency? A guide for ico tokens',
                 text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
             },
             {
@@ -262,7 +262,7 @@ faqTab: [
         tabContent:[
             {
                 id: 1,
-                label: 'What is cryptocurrency? A guide for beginners',
+                label: 'What is cryptocurrency? A guide for investors',
                 text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
             },
             {

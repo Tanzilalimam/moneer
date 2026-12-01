@@ -10,6 +10,10 @@ function handleActive(tabKey){
     setActiveTab(tabKey);
 }
 
+let activeFaq = dummyData.faqTab.find((item)=>{
+    return item.tabKey === activeTab
+});
+
     return(
         <section>
             <BreadCrumb text='faq' roottext='home'></BreadCrumb>
@@ -30,18 +34,14 @@ function handleActive(tabKey){
                     </div>
                     <div className="grid grid-cols-2 gap-10">
                         {
-                            dummyData.faqTab.map((item)=>{
+                            activeFaq.tabContent.map((item)=>{
                                 return(
-                                    item.tabContent.map((item)=>{
-                                        return(
-                        <div className="flex flex-col items-start gap-5">
-                            <h5 className="text-black1 text-lg font-monts font-bold leading-6.5 tracking-[.33px]">{item.label}</h5>
-                            <p className="w-133 text-grey3 font-lato leading-7">
-                                {item.text}
-                            </p>
-                        </div>
-                                        )
-                                    })
+                                <div className="flex flex-col items-start gap-5">
+                                    <h5 className="text-black1 text-lg font-monts font-bold leading-6.5 tracking-[.33px]">{item.label}</h5>
+                                    <p className="w-133 text-grey3 font-lato leading-7">
+                                        {item.text}
+                                    </p>
+                                </div>
                                 )
                             })
                         }
