@@ -3,7 +3,7 @@ import Rootlayout from "./components/layouts/Rootlayout";
 import Error from "./components/common/error/Error";
 import HomeIndex from "./pages/home/HomeIndex";
 import AboutIndex from "./pages/about/AboutIndex";
-
+import FaqIndex from "./pages/faq/FaqIndex";
 
 function App() {
 
@@ -13,6 +13,7 @@ createRoutesFromElements(
     <Route element={<Rootlayout/>}>
       <Route path="/" element={<HomeIndex/>}></Route>
       <Route path="/about" element={<AboutIndex/>}></Route>
+      <Route path="/faq" element={<FaqIndex/>}></Route>
     </Route>
     <Route path="*" element={<Error/>}></Route>
   </>

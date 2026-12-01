@@ -22,7 +22,7 @@ const Error = function(){
                 <div className="flex flex-col items-center gap-1 absolute bottom-[13%] left-[65%] -translate-y-1/2 -translate-x-1/2 z-30">
                     <h2 className="text-blue2 text-[120px] font-monts font-bold">404</h2>
                     <span className="text-black1 font-monts font-bold">Sorry, Page not Found</span>
-                    <NavLink to={'/'} className='my-2 py-3.25 px-7.5 bg-linear-to-r from-blue2 from-20% to-blue3 text-white text-sm font-monts font-semibold border border-transparent rounded-3xl capitalize cursor-pointer hover:bg-linear-to-r hover:from-blue3 from-20% hover:to-blue2'>back to home page</NavLink>
+                    <NavLink to={'/'} className='my-2 py-3.25 px-7.5 bg-linear-to-r from-blue3 from-20% to-blue2 text-grey2 hover:text-white text-sm font-monts font-semibold border border-transparent rounded-3xl capitalize cursor-pointer trans hover:bg-linear-to-r hover:from-blue2 from-20% hover:to-blue3'>back to home page</NavLink>
                 </div>
                 <Img src={Bitcoins} alt='bitcoins' className='w-75 absolute top-[78%] left-[65%] -translate-y-1/2 -translate-x-1/2 z-20'></Img>
                 <Img src={Wingsm} alt='wingsm' className='w-30 absolute bottom-[3%] right-[9%] -translate-y-1/2 -translate-x-1/2 z-20'></Img>

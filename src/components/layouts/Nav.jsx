@@ -18,7 +18,7 @@ const Nav = function(){
                         dummyData.navData.map((item)=>{
                             return(
                             <NavLink to={item.url} className={'group'}>
-                                <li key={item.id} className="text-white font-lato font-bold capitalize cursor-pointer">{item.label}</li>
+                                <li key={item.id} className="text-white font-lato font-bold capitalize cursor-pointer trans group-hover:text-orange1">{item.label}</li>
                                 <div className="mt-1.75 bg-linear-to-r from-pink1 from-30% to-orange1 h-0.5 w-0 rounded-sm trans group-hover:w-full"></div>
                             </NavLink>
                             )

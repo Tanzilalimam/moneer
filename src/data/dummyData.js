@@ -140,6 +140,61 @@ infoChart: [
         price: '20k'
     },
 ],
+faqTab: [
+    {
+        id: 1,
+        title: "beginner's guide",
+        tabKey: 'beginner guide',
+        tabContent:[
+            {
+                id: 1,
+                label: 'What is cryptocurrency? A guide for beginners',
+                text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
+            },
+            {
+                id: 2,
+                label: 'How does blockchain work?',
+                text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
+            },
+            {
+                id: 3,
+                label: 'What Is Dollar-Cost Averaging?',
+                text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
+            },
+            {
+                id: 4,
+                label: 'What Is An ICO Token And How Does It work?',
+                text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
+            },
+            {
+                id: 5,
+                label: 'What Is Ripple. Everything You Need To Know',
+                text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
+            },
+            {
+                id: 6,
+                label: 'A 5-Step Guide to Planning Your IDO',
+                text: 'Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus. Quisque malesuada non dui id faucibus. Sed sodales dapibus vestibulum. Phasellus imperdiet tellus ac mauris congue, sit amet condimentum augue elementum',
+            },
+        ]
+        
+    },
+    {
+        id: 2,
+        title: "security",
+        url: ''
+    },
+    {
+        id: 3,
+        title: "ICO tokens",
+        url: ''
+    },
+    {
+        id: 4,
+        title: "investors guide",
+        url: ''
+    },
+],
 }
 
 export default dummyData
