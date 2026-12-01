@@ -3,7 +3,7 @@ import Feature from "../../components/pages/home/Feature"
 import AboutInfo from "../../components/pages/home/AboutInfo"
 import Infochart from "../../components/pages/home/Infochart"
 import Reporterapp from "../../components/pages/home/Reporterapp"
-import Faq from "../../components/pages/home/Faq"
+import Faq from "../../components/pages/faq/Faq"
 
 const HomeIndex = function(){
     return(

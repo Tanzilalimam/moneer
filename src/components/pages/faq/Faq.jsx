@@ -16,7 +16,6 @@ let activeFaq = dummyData.faqTab.find((item)=>{
 
     return(
         <section>
-            <BreadCrumb text='faq' roottext='home'></BreadCrumb>
             <div className="container">
                 <div className="py-25 flex flex-col justify-center items-center gap-8">
                     <h2 className="text-black1 text-4xl font-monts font-bold capitalize">frequently asked questions</h2>

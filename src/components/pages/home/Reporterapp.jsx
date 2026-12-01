@@ -9,7 +9,7 @@ import Btn from "../../../ui/Btn"
 const Reporterapp = function(){
 
     return(
-        <section className="mt-10 py-25 bg-white3 relative">
+        <section className="mt-10 mb-30 py-25 bg-white3 relative">
             <div className="container">
                 <div className="flex flex-col items-center gap-10">
                     <h2 className="text-black1 text-4xl font-monts font-bold capitalize">
