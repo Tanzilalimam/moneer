@@ -1,6 +1,6 @@
 import { useState } from "react"
 import dummyData from "../../../data/dummyData"
-import BreadCrumb from "../../common/BreadCrumb"
+import FaqForm from "./FaqForm";
 
 const Faq = function(){
 let [activeTab, setActiveTab] = useState(dummyData.faqTab[0].tabKey);
@@ -45,6 +45,7 @@ let activeFaq = dummyData.faqTab.find((item)=>{
                             })
                         }
                     </div>
+                    <FaqForm></FaqForm>
                 </div>
             </div>
         </section>
