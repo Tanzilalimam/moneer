@@ -3,7 +3,7 @@ import Btn from "../../../ui/Btn"
 const Signup = function(){
 
     return(
-        <section className="my-15">
+        <section className="py-15 bg-white3">
             <div className="container">
                 <div className="flex flex-col items-center gap-5">
                     <h3 className="text-blue4 text-xl font-monts font-bold tracking-[1.07px]">Get crypto analysis, news and updates</h3>
