@@ -5,6 +5,7 @@ import SignupIndex from "./pages/signup/SignupIndex";
 import HomeIndex from "./pages/home/HomeIndex";
 import AboutIndex from "./pages/about/AboutIndex";
 import FaqIndex from "./pages/faq/FaqIndex";
+import DashIndex from "./pages/dash/DashIndex";
 
 function App() {
 
@@ -16,6 +17,7 @@ createRoutesFromElements(
       <Route path="/" element={<HomeIndex/>}></Route>
       <Route path="/about" element={<AboutIndex/>}></Route>
       <Route path="/faq" element={<FaqIndex/>}></Route>
+      <Route path="/dashpage" element={<DashIndex/>}></Route>
     </Route>
     <Route path="*" element={<Error/>}></Route>
   </>

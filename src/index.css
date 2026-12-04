@@ -5,8 +5,10 @@
 @theme{
   --color-nav1: #141778;
   --color-pink1: #ff357d;
+  --color-emerald: #00c3b7;
   --color-orange1: #ff6f33;
   --color-orange2: #ff5851;
+  --color-orange3: #f3ba2f;
   --color-black1: #000619;
   --color-blue1: #2a2aff;
   --color-blue2: #5f5fff;
@@ -38,6 +40,18 @@
   height: 120vh;
   width: 100vw;
   background: url(./assets/img/heroimg.png);
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: -6.5%;
+  left: 0;
+  z-index: -1;
+}
+.dbannner{
+  height: 120vh;
+  width: 100vw;
+  background: url(./assets/img/header.png);
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;

@@ -1,5 +1,7 @@
 import { FaCoins, FaLightbulb, FaUserShield } from "react-icons/fa";
-
+import { GiPayMoney } from "react-icons/gi";
+import { AiOutlineStock } from "react-icons/ai";
+import { IoRocket } from "react-icons/io5";
 
 const dummyData = {
 navData: [
@@ -104,6 +106,26 @@ feature: [
         icon: FaUserShield,
         title: 'The most secured currency ever',
         label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+],
+dFeature: [
+    {
+        id: 1,
+        icon: GiPayMoney,
+        title: 'Fundraising Mechanism ',
+        label: ' Suspendisse nec tempus massa. Mauris sed justo at tellus dignissim fringilla at non lorem. Vivamus ultricies sit amet eros vitae lobortis',
+    },
+    {
+        id: 2,
+        icon: AiOutlineStock,
+        title: 'KYC/AML Checks ',
+        label: 'Maecenas tempus lacus dignissim, fringilla magna at, porta ligula. Morbi bibendum magna urna, ut mollis ligula commodo eu. Integer',
+    },
+    {
+        id: 3,
+        icon: IoRocket,
+        title: 'Marketing Strategy ',
+        label: 'Vivamus ultricies sit amet eros vitae lobortisSuspendisse potenti. Nunc imperdiet placerat quam vitae semper. Suspendisse nec tempus massa',
     },
 ],
 infoCounter: [
@@ -294,6 +316,29 @@ faqTab: [
         
     },
 ],
+
+solution: [
+    {
+        id: 1,
+        label: 'Pre-Sale Starts',
+        text: 'August 23, 2021'
+    },
+    {
+        id: 2,
+        label: 'Minimal amount to Investors',
+        text: '0,2 BTC/ 1 BSC/ 1 ETH'
+    },
+    {
+        id: 3,
+        label: 'End Sale',
+        text: 'Sept. 28, 2021'
+    },
+    {
+        id: 4,
+        label: 'Token Rate',
+        text: '1 Token=0.0000001 USD'
+    },
+]
 }
 
 export default dummyData
