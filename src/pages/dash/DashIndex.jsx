@@ -4,7 +4,7 @@ import Solution from "../../components/pages/dash/Solution"
 import Promotecrypto from "../../components/pages/dash/Promotecrypto"
 import Tokenroadmap from "../../components/pages/dash/Tokenroadmap"
 import Rpro from "../../components/pages/dash/Rpro"
-import Dfaq from "../../components/pages/faq/FaqForm"
+import Dfaq from "../../components/pages/dash/Dfaq"
 
 const DashIndex = function(){
 
