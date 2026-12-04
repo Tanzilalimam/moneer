@@ -2,6 +2,8 @@ import { FaCoins, FaLightbulb, FaUserShield } from "react-icons/fa";
 import { GiPayMoney } from "react-icons/gi";
 import { AiOutlineStock } from "react-icons/ai";
 import { IoRocket } from "react-icons/io5";
+import List from '../assets/img/list.png';
+import Give from '../assets/img/give.png';
 
 const dummyData = {
 navData: [
@@ -337,6 +339,20 @@ solution: [
         id: 4,
         label: 'Token Rate',
         text: '1 Token=0.0000001 USD'
+    },
+],
+promoteCrypto: [
+    {
+        id: 1,
+        img: List,
+        title: 'IEOs take place on a crypto exchange on behalf of the company that is launching new tokens',
+        text: 'Quisque maximus, felis quis varius tincidunt, urna libero ultrices magna, non maximus odio turpis vitae est. Aliquam sit amet urna lectus. Donec id elementum diam. Cras enim odio, ornare in tellus non, fermentum ornare arcu. Pellentesque turpis felis, scelerisque '
+    },
+    {
+        id: 2,
+        img: Give,
+        title: 'Additional marketing strategies in order to raise the liquidity of the IEO asset',
+        text: 'Donec id elementum diam. Cras enim odio, ornare in tellus non, fermentum ornare arcu. Pellentesque turpis felis, scelerisque '
     },
 ]
 }

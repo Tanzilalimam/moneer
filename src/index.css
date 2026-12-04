@@ -80,3 +80,11 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
+.bg5{
+  height: 100%;
+  width: 100%;
+  background: url(./assets/img/info.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
