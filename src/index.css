@@ -88,3 +88,11 @@
   background-size: cover;
   background-repeat: no-repeat;
 }
+.bg6{
+  height: 100%;
+  width: 100%;
+  background: url(./assets/img/roadmap.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}

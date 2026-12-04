@@ -344,13 +344,13 @@ solution: [
 promoteCrypto: [
     {
         id: 1,
-        img: List,
+        img: Give,
         title: 'IEOs take place on a crypto exchange on behalf of the company that is launching new tokens',
         text: 'Quisque maximus, felis quis varius tincidunt, urna libero ultrices magna, non maximus odio turpis vitae est. Aliquam sit amet urna lectus. Donec id elementum diam. Cras enim odio, ornare in tellus non, fermentum ornare arcu. Pellentesque turpis felis, scelerisque '
     },
     {
         id: 2,
-        img: Give,
+        img: List,
         title: 'Additional marketing strategies in order to raise the liquidity of the IEO asset',
         text: 'Donec id elementum diam. Cras enim odio, ornare in tellus non, fermentum ornare arcu. Pellentesque turpis felis, scelerisque '
     },
