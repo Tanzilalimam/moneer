@@ -43,6 +43,7 @@ navData: [
         url: '/contact'
     },
 ],
+
 footData: [
     {
         id: 1,
@@ -75,6 +76,7 @@ footData: [
         url: '/contact'
     },
 ],
+
 recentNews: [
     {
         id: 1,
@@ -95,6 +97,7 @@ recentNews: [
         url: '/'
     },
 ],
+
 feature: [
     {
         id: 1,
@@ -115,6 +118,7 @@ feature: [
         label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
     },
 ],
+
 dFeature: [
     {
         id: 1,
@@ -135,6 +139,7 @@ dFeature: [
         label: 'Vivamus ultricies sit amet eros vitae lobortisSuspendisse potenti. Nunc imperdiet placerat quam vitae semper. Suspendisse nec tempus massa',
     },
 ],
+
 infoCounter: [
     {
         id: 1,
@@ -152,6 +157,7 @@ infoCounter: [
         label: 'Market places'
     },
 ],
+
 infoChart: [
     {
         id: 1,
@@ -169,6 +175,7 @@ infoChart: [
         price: '20k'
     },
 ],
+
 faqTab: [
     {
         id: 1,
@@ -346,6 +353,7 @@ solution: [
         text: '1 Token=0.0000001 USD'
     },
 ],
+
 promoteCrypto: [
     {
         id: 1,
@@ -360,6 +368,7 @@ promoteCrypto: [
         text: 'Donec id elementum diam. Cras enim odio, ornare in tellus non, fermentum ornare arcu. Pellentesque turpis felis, scelerisque '
     },
 ],
+
 rPro: [
     {
         id: 1,
@@ -380,6 +389,7 @@ rPro: [
         text: 'Tracking Splution to accelerate the shipmen process'
     },
 ],
+
 trust: [
     {
         id:1,
@@ -406,6 +416,7 @@ trust: [
         text: 'Fusce gravida aliquet imperdiet. Nullam ultrices arcu id purus lacinia, a viverra'
     },
 ],
+
 investCrypto: [
     {
         id: 1,
@@ -421,6 +432,198 @@ investCrypto: [
         id: 3,
         title: 'Extremely simple user interface:',
         text: 'Elementum ligula, non posuere metus. Aliquam bibendum mi egestas mi tempus hendrerit'
+    },
+],
+
+stuffTab: [
+    {
+        id: 1,
+        title: "advisors",
+        tabKey: 'advisors',
+        tabContent:[
+            {
+                id: 1,
+                img: Image,
+                uName: 'Richard D. Brandon',
+                ico_s: 87,
+                rate: 4.36
+            },
+            {
+                id: 2,
+                img: Image,
+                uName: 'George McMillan',
+                ico_s: 81,
+                rate: 4.12
+            },
+            {
+                id: 3,
+                img: Image,
+                uName: 'Alexander Ferguson',
+                ico_s: 76,
+                rate: 3.65
+            },
+            {
+                id: 4,
+                img: Image,
+                uName: 'William Treors',
+                ico_s: 56,
+                rate: 3.12
+            },
+            {
+                id: 5,
+                img: Image,
+                uName: 'George Washington',
+                ico_s: 62,
+                rate: 3.80
+            },
+            {
+                id: 6,
+                img: Image,
+                uName: 'clair Simons',
+                ico_s: 32,
+                rate: 4.87
+            },
+            {
+                id: 7,
+                img: Image,
+                uName: 'Alex Fred',
+                ico_s: 26,
+                rate: 4.25
+            },
+            {
+                id: 8,
+                img: Image,
+                uName: 'Ted F. Davis',
+                ico_s: 78,
+                rate: 4.24
+            },
+        ]
+    },
+    {
+        id: 2,
+        title: "blockchain people",
+        tabKey: 'blockchain',
+        tabContent:[
+            {
+                id: 1,
+                img: Image,
+                uName: 'Mona Munu',
+                ico_s: 17,
+                rate: 4.00
+            },
+            {
+                id: 2,
+                img: Image,
+                uName: 'Tona Tunu',
+                ico_s: 30,
+                rate: 3.12
+            },
+            {
+                id: 3,
+                img: Image,
+                uName: 'Ala Alu',
+                ico_s: 56,
+                rate: 4.65
+            },
+            {
+                id: 4,
+                img: Image,
+                uName: 'William Treors',
+                ico_s: 56,
+                rate: 3.12
+            },
+            {
+                id: 5,
+                img: Image,
+                uName: 'George Washington',
+                ico_s: 62,
+                rate: 3.80
+            },
+            {
+                id: 6,
+                img: Image,
+                uName: 'clair Simons',
+                ico_s: 32,
+                rate: 4.87
+            },
+            {
+                id: 7,
+                img: Image,
+                uName: 'Alex Fred',
+                ico_s: 26,
+                rate: 4.25
+            },
+            {
+                id: 8,
+                img: Image,
+                uName: 'Ted F. Davis',
+                ico_s: 78,
+                rate: 4.24
+            },
+        ]
+    },
+    {
+        id: 3,
+        title: "investors",
+        tabKey: 'investors',
+        tabContent:[
+            {
+                id: 1,
+                img: Image,
+                uName: 'Kala Kulu',
+                ico_s: 48,
+                rate: 3.36
+            },
+            {
+                id: 2,
+                img: Image,
+                uName: 'Nala Nulu',
+                ico_s: 18,
+                rate: 2.12
+            },
+            {
+                id: 3,
+                img: Image,
+                uName: 'Ela Elu',
+                ico_s: 26,
+                rate: 1.65
+            },
+            {
+                id: 4,
+                img: Image,
+                uName: 'William Treors',
+                ico_s: 56,
+                rate: 3.12
+            },
+            {
+                id: 5,
+                img: Image,
+                uName: 'George Washington',
+                ico_s: 62,
+                rate: 3.80
+            },
+            {
+                id: 6,
+                img: Image,
+                uName: 'clair Simons',
+                ico_s: 32,
+                rate: 4.87
+            },
+            {
+                id: 7,
+                img: Image,
+                uName: 'Alex Fred',
+                ico_s: 26,
+                rate: 4.25
+            },
+            {
+                id: 8,
+                img: Image,
+                uName: 'Ted F. Davis',
+                ico_s: 78,
+                rate: 4.24
+            },
+        ]
     },
 ]
 }
