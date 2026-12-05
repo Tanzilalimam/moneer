@@ -3,6 +3,8 @@ import Trust from "../../components/pages/about/Trust"
 import Stexc from "../../components/pages/about/Stexc"
 import Investcrypto from "../../components/pages/about/Investcrypto"
 import Infochart from "../../components/pages/about/Infochart"
+import Partners from "../../components/pages/about/Partners"
+import Signup from "../../components/layouts/signup/Signup"
 
 const AboutIndex = function(){
 
@@ -13,6 +15,8 @@ const AboutIndex = function(){
         <Stexc></Stexc>
         <Investcrypto></Investcrypto>
         <Infochart></Infochart>
+        <Partners></Partners>
+        <Signup></Signup>
         </>
     )
 }
