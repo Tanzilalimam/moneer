@@ -5,6 +5,10 @@ import { IoRocket } from "react-icons/io5";
 import List from '../assets/img/list.png';
 import Give from '../assets/img/give.png';
 import Image from '../assets/img/image.png';
+import Cback from '../assets/img/cback.png';
+import Fsol from '../assets/img/fsol.png';
+import Cuscare from '../assets/img/cuscare.png';
+import Wall from '../assets/img/wall.png';
 
 const dummyData = {
 navData: [
@@ -374,6 +378,32 @@ rPro: [
         img: Image,
         cat: 'Development',
         text: 'Tracking Splution to accelerate the shipmen process'
+    },
+],
+trust: [
+    {
+        id:1,
+        img: Cback,
+        title: 'Safe and Confidential ',
+        text: 'Nunc rhoncus scelerisque nulla sit amet aliquet. Vivamus nec erat tellus. Proin ut porta neque'
+    },
+    {
+        id:2,
+        img: Fsol,
+        title: 'Fast Solutions',
+        text: 'Suspendisse potenti. Nunc imperdiet placerat quam vitae semper. Suspendisse nec'
+    },
+    {
+        id:3,
+        img: Cuscare,
+        title: 'Customer Care',
+        text: 'Duis mauris tellus, interdum eget faucibus ut, euismod ut est. Curabitur sed erat nec'
+    },
+    {
+        id:4,
+        img: Wall,
+        title: 'Cashback Program',
+        text: 'Fusce gravida aliquet imperdiet. Nullam ultrices arcu id purus lacinia, a viverra'
     },
 ]
 }
