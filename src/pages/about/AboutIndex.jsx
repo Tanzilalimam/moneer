@@ -1,6 +1,8 @@
 import BreadCrumb from "../../components/common/BreadCrumb"
 import Trust from "../../components/pages/about/Trust"
 import Stexc from "../../components/pages/about/Stexc"
+import Investcrypto from "../../components/pages/about/Investcrypto"
+import Infochart from "../../components/pages/about/Infochart"
 
 const AboutIndex = function(){
 
@@ -9,6 +11,8 @@ const AboutIndex = function(){
         <BreadCrumb text='about us' roottext='home'></BreadCrumb>
         <Trust></Trust>
         <Stexc></Stexc>
+        <Investcrypto></Investcrypto>
+        <Infochart></Infochart>
         </>
     )
 }

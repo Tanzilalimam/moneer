@@ -405,6 +405,23 @@ trust: [
         title: 'Cashback Program',
         text: 'Fusce gravida aliquet imperdiet. Nullam ultrices arcu id purus lacinia, a viverra'
     },
+],
+investCrypto: [
+    {
+        id: 1,
+        title: 'Solid variety of altcoin choices:',
+        text: 'Aliquam bibendum mi egestas mi tempus hendrerit lorem ipsum dolor'
+    },
+    {
+        id: 2,
+        title: 'Extremely simple user interface:',
+        text: 'Elementum ligula, non posuere metus. Aliquam bibendum mi egestas mi tempus hendrerit'
+    },
+    {
+        id: 3,
+        title: 'Extremely simple user interface:',
+        text: 'Elementum ligula, non posuere metus. Aliquam bibendum mi egestas mi tempus hendrerit'
+    },
 ]
 }
 
