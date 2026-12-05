@@ -4,6 +4,7 @@ import { AiOutlineStock } from "react-icons/ai";
 import { IoRocket } from "react-icons/io5";
 import List from '../assets/img/list.png';
 import Give from '../assets/img/give.png';
+import Image from '../assets/img/image.png';
 
 const dummyData = {
 navData: [
@@ -353,6 +354,26 @@ promoteCrypto: [
         img: List,
         title: 'Additional marketing strategies in order to raise the liquidity of the IEO asset',
         text: 'Donec id elementum diam. Cras enim odio, ornare in tellus non, fermentum ornare arcu. Pellentesque turpis felis, scelerisque '
+    },
+],
+rPro: [
+    {
+        id: 1,
+        img: Image,
+        cat: 'Blockchain IoT/Firmware',
+        text: 'Build trust IoT data  for Mobile Crypto Wallet App'
+    },
+    {
+        id: 2,
+        img: Image,
+        cat: 'Crypto PR',
+        text: 'Optimization of Crypto PR Strategy'
+    },
+    {
+        id: 3,
+        img: Image,
+        cat: 'Development',
+        text: 'Tracking Splution to accelerate the shipmen process'
     },
 ]
 }
