@@ -17,7 +17,7 @@ createRoutesFromElements(
       <Route path="/signup" element={<SignupIndex/>}></Route>
       <Route path="/" element={<HomeIndex/>}></Route>
       <Route path="/about" element={<AboutIndex/>}></Route>
-      <Route path="/services" element={<ServiceIndex/>}></Route>
+      <Route path="/service" element={<ServiceIndex/>}></Route>
       <Route path="/faq" element={<FaqIndex/>}></Route>
       <Route path="/dashpage" element={<DashIndex/>}></Route>
     </Route>
