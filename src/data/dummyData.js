@@ -9,6 +9,12 @@ import Cback from '../assets/img/cback.png';
 import Fsol from '../assets/img/fsol.png';
 import Cuscare from '../assets/img/cuscare.png';
 import Wall from '../assets/img/wall.png';
+import Icon1 from '../assets/img/icon1.png'
+import Icon2 from '../assets/img/icon2.png'
+import Icon3 from '../assets/img/icon3.png'
+import Icon4 from '../assets/img/icon4.png'
+import Icon5 from '../assets/img/icon5.png'
+import Icon6 from '../assets/img/icon6.png'
 
 const dummyData = {
 navData: [
@@ -624,6 +630,51 @@ stuffTab: [
                 rate: 4.24
             },
         ]
+    },
+],
+
+services: [
+    {
+        id: 1,
+        img: Icon1,
+        title: 'Decentralized Finance (DeFi)',
+        text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+        url: '/'
+    },
+    {
+        id: 2,
+        img: Icon2,
+        title: 'Optimization of Crypto PR Strategy',
+        text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+        url: '/'
+    },
+    {
+        id: 3,
+        img: Icon3,
+        title: 'IEO on Exchanges Liquidity of the IEO asset',
+        text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+        url: '/'
+    },
+    {
+        id: 4,
+        img: Icon4,
+        title: 'Cryptocurrency Analytical Review',
+        text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+        url: '/'
+    },
+    {
+        id: 5,
+        img: Icon5,
+        title: 'White Paper Development for Crypto Projects ',
+        text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+        url: '/'
+    },
+    {
+        id: 6,
+        img: Icon6,
+        title: 'Listing the Top Exchanges and Solutions',
+        text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+        url: '/'
     },
 ]
 }
