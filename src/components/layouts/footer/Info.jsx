@@ -10,7 +10,7 @@ const Info = function(){
         <>
         <div className="flex flex-col items-start gap-4">
                         <Img src={Logo} alt='logo'></Img>
-                        <Para className='w-71.25' text='Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin commodo'></Para>
+                        <Para className='w-71.25 text-white' text='Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Proin commodo'></Para>
                         <div className="flex items-center gap-4">
                             <FaEnvelope className="text-orange1 font-black"/>
                             <span className="text-white font-lato tracking-[.7px]">monnersupport@email.com</span>

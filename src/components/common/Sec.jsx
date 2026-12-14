@@ -12,7 +12,7 @@ const Sec = function({text, title}){
                     <Img src={Placeholder4} alt='pic'></Img>
                 </div>
                 <div className="pr-10 flex flex-col items-start gap-10">
-                    <h2 className="w-133.75 text-3xl text-black1 font-monts font-bold leading-12">{title}</h2>
+                    <h2 className="w-133.75 text-3xl text-black1 font-monts font-bold leading-12 capitalize">{title}</h2>
                     <div className="grid grid-cols-2 gap-8">
                         {
                             dummyData.solution.map((item)=>{

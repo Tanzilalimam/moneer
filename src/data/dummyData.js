@@ -2,6 +2,7 @@ import { FaCoins, FaLightbulb, FaUserShield } from "react-icons/fa";
 import { GiPayMoney } from "react-icons/gi";
 import { AiOutlineStock } from "react-icons/ai";
 import { IoRocket } from "react-icons/io5";
+import { MdChevronRight } from "react-icons/md";
 import List from '../assets/img/list.png';
 import Give from '../assets/img/give.png';
 import Image from '../assets/img/image.png';
@@ -639,42 +640,116 @@ services: [
         img: Icon1,
         title: 'Decentralized Finance (DeFi)',
         text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
-        url: '/'
+        url: '/service/:id'
     },
     {
         id: 2,
         img: Icon2,
         title: 'Optimization of Crypto PR Strategy',
         text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
-        url: '/'
+        url: '/service/:id'
     },
     {
         id: 3,
         img: Icon3,
         title: 'IEO on Exchanges Liquidity of the IEO asset',
         text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
-        url: '/'
+        url: '/service/:id'
     },
     {
         id: 4,
         img: Icon4,
         title: 'Cryptocurrency Analytical Review',
         text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
-        url: '/'
+        url: '/service/:id'
     },
     {
         id: 5,
         img: Icon5,
         title: 'White Paper Development for Crypto Projects ',
         text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
-        url: '/'
+        url: '/service/:id'
     },
     {
         id: 6,
         img: Icon6,
         title: 'Listing the Top Exchanges and Solutions',
         text: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
-        url: '/'
+        url: '/service/:id'
+    },
+],
+
+IEOser: [
+    {
+        id: 1,
+        title: 'Token and Wallet Creation/Development',
+        text: 'Aliquam bibendum mi egestas mi tempus hendrerit lorem ipsum dolor '
+    },
+    {
+        id: 2,
+        title: 'Exchange Listing',
+        text: 'Elementum ligula, non posuere metus. Aliquam bibendum mi egestas mi tempus hendrerit'
+    },
+    {
+        id: 3,
+        title: 'White Paper Drafting',
+        text: 'Mauris vitae nisi porttitor, porttitor nisi in, pharetra nisl. Pellentesque sed est urna. Ut sed ipsum tortor. Suspendisse justo massa, tristique'
+    },
+    {
+        id: 4,
+        title: 'Investors Desk',
+        text: 'Elementum ligula, non posuere metus. Aliquam bibendum mi egestas mi tempus hendrerit'
+    },
+],
+
+explore: [
+    {
+        id: 1,
+        icon: MdChevronRight,
+        title: 'Blockchain Development',
+        text: 'Integer posuere fermentum pretium. Proin malesuada'
+    },
+    {
+        id: 2,
+        icon: MdChevronRight,
+        title: 'Smart Contracts Regulation',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
+    {
+        id: 3,
+        icon: MdChevronRight,
+        title: 'KYC/AML and security checks of all the participants',
+        text: 'KYC/AML and security checks of all the participants'
+    },
+    {
+        id: 4,
+        icon: MdChevronRight,
+        title: '24/7 support on all IEO stages',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
+    {
+        id: 5,
+        icon: MdChevronRight,
+        title: 'Decentralized Finance (DeFi)',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
+    {
+        id: 6,
+        icon: MdChevronRight,
+        title: 'Marketing/Outreaching Strategy',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
+    {
+        id: 7,
+        icon: MdChevronRight,
+        title: 'Efficient listing process',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
+    {
+        id: 4,
+        icon: MdChevronRight,
+        title: 'Marketing Plan from CoinMarketCap',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
     },
 ]
 }
