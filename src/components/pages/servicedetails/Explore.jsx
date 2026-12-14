@@ -21,7 +21,6 @@ const Explore = function(){
                     </div>
                     ) })
                     }
-                    
                 </div>
             </div>
         </section>

@@ -751,6 +751,21 @@ explore: [
         title: 'Marketing Plan from CoinMarketCap',
         text: 'Integer posuere fermentum pretium. Proin malesuada '
     },
+],
+
+blockChain: [
+    {
+        id: 1,
+        icon: MdChevronRight,
+        title: 'Blockchain Development',
+        text: 'Integer posuere fermentum pretium. Proin malesuada'
+    },
+    {
+        id: 2,
+        icon: MdChevronRight,
+        title: 'Smart Contracts Regulation',
+        text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
 ]
 }
 
