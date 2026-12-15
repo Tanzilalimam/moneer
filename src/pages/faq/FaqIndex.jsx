@@ -5,7 +5,7 @@ const FaqIndex = function(){
 
     return(
         <>
-        <BreadCrumb text='faq' roottext='home'></BreadCrumb>
+        <BreadCrumb title='faq' text='faq' roottext='home'></BreadCrumb>
         <Faq></Faq>
         </>
     )

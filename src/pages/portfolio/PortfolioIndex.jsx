@@ -9,7 +9,7 @@ const PortfolioIndex = function(){
 
     return(
         <>
-        <BreadCrumb text='our cases' roottext='home'></BreadCrumb>
+        <BreadCrumb title='our cases' text='our cases' roottext='home'></BreadCrumb>
         <Cexch></Cexch>
         <Tradingplat></Tradingplat>
         <Rpro></Rpro>

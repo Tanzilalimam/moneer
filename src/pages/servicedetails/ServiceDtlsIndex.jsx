@@ -10,7 +10,7 @@ const ServiceDtlsIndex = function(){
 
     return(
         <>
-        <BreadCrumb text='service details' roottext='home'></BreadCrumb>
+        <BreadCrumb title='ieo on exchanges' text='service details' roottext='home'></BreadCrumb>
         <ServiceDtls></ServiceDtls>
         <IEOser></IEOser>
         <Promotecrypto></Promotecrypto>

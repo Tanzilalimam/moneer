@@ -1,4 +1,5 @@
-import { FaCoins, FaLightbulb, FaUserShield } from "react-icons/fa";
+import { FaCoins, FaLightbulb, FaUserShield, FaFileInvoiceDollar, FaHandHoldingMedical } from "react-icons/fa";
+import { FaMoneyBills } from "react-icons/fa6";
 import { GiPayMoney } from "react-icons/gi";
 import { AiOutlineStock } from "react-icons/ai";
 import { IoRocket } from "react-icons/io5";
@@ -10,6 +11,7 @@ import Cback from '../assets/img/cback.png';
 import Fsol from '../assets/img/fsol.png';
 import Cuscare from '../assets/img/cuscare.png';
 import Wall from '../assets/img/wall.png';
+import Placeholder from '../assets/img/Placeholder.png'
 import Icon1 from '../assets/img/icon1.png'
 import Icon2 from '../assets/img/icon2.png'
 import Icon3 from '../assets/img/icon3.png'
@@ -765,6 +767,117 @@ blockChain: [
         icon: MdChevronRight,
         title: 'Smart Contracts Regulation',
         text: 'Integer posuere fermentum pretium. Proin malesuada '
+    },
+],
+
+blockChainSol: [
+    {
+        id: 1,
+        icon: FaCoins,
+        title: 'Converts well, receive more',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 2,
+        icon: FaFileInvoiceDollar,
+        title: 'Trusted Supplier Management',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 3,
+        icon: FaMoneyBills,
+        title: 'Blockchain Letter Guarantee',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 4,
+        icon: FaHandHoldingMedical,
+        title: 'Helthcare and Life Sciences',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 5,
+        icon: FaLightbulb,
+        title: 'Digital Identity Management',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+    {
+        id: 6,
+        icon: AiOutlineStock,
+        title: 'Supply Chain Transparency',
+        label: 'Aenean varius ultricies dapibus. Vivamus et tortor et libero cursus facilisis et a tortor. Etiam eleifend eleifend',
+    },
+],
+
+pricePlans: [
+    {
+        id: 1,
+        img: Placeholder,
+        title: 'startups',
+        price: '$12.99 /mo',
+        offers: [
+            {
+                id: 1,
+                title: 'Mobile App',
+                text: 'Aliquam bibendum mi egestas mi tempus hendrerit lorem ipsum dolor '
+            },
+            {
+                id: 2,
+                title: 'free Marketing Plan',
+                text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
+            },
+            {
+                id: 3,
+                title: '24/7 Support',
+                text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
+            },
+        ]
+    },
+    {
+        id: 2,
+        img: Placeholder,
+        title: 'entreprenuers',
+        price: '$58.99 /mo',
+        offers: [
+            {
+                id: 1,
+                title: 'Website & Mobile App',
+                text: 'Aliquam bibendum mi egestas mi tempus hendrerit lorem ipsum dolor '
+            },
+            {
+                id: 2,
+                title: 'Advanced Marketing Plan',
+                text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
+            },
+            {
+                id: 3,
+                title: '24/7 Support',
+                text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
+            },
+        ]
+    },
+    {
+        id: 3,
+        img: Placeholder,
+        title: 'investors',
+        price: '$90.99 /mo',
+        offers: [
+            {
+                id: 1,
+                title: 'individual development',
+                text: 'Aliquam bibendum mi egestas mi tempus hendrerit lorem ipsum dolor '
+            },
+            {
+                id: 2,
+                title: 'individual marketing strategy',
+                text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
+            },
+            {
+                id: 3,
+                title: '24/7 Support',
+                text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
+            },
+        ]
     },
 ]
 }

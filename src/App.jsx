@@ -9,6 +9,7 @@ import DashIndex from "./pages/dash/DashIndex";
 import ServiceIndex from "./pages/services/ServiceIndex";
 import ServiceDtlsIndex from "./pages/servicedetails/ServiceDtlsIndex";
 import PortfolioIndex from "./pages/portfolio/PortfolioIndex";
+import PriceIndex from "./pages/prices/PriceIndex";
 
 function App() {
 
@@ -24,6 +25,7 @@ createRoutesFromElements(
       <Route path="/faq" element={<FaqIndex/>}></Route>
       <Route path="/dashpage" element={<DashIndex/>}></Route>
       <Route path="/portfolio" element={<PortfolioIndex/>}></Route>
+      <Route path="/page" element={<PriceIndex/>}></Route>
     </Route>
     <Route path="*" element={<Error/>}></Route>
   </>

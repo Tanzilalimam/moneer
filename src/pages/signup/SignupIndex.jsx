@@ -5,7 +5,7 @@ const SignupIndex = function(){
 
     return(
         <>
-        <BreadCrumb text='sign up' roottext='home'></BreadCrumb>
+        <BreadCrumb title= 'sign up' text='sign up' roottext='home'></BreadCrumb>
         <Signup></Signup>
         </>
     )

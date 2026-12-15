@@ -9,7 +9,7 @@ const ServiceIndex = function(){
 
     return(
         <>
-        <BreadCrumb text='services' roottext='home'></BreadCrumb>        
+        <BreadCrumb title='services' text='services' roottext='home'></BreadCrumb>        
         <Serpro></Serpro>
         <Tsrm></Tsrm>
         <Mplan></Mplan>

@@ -11,7 +11,7 @@ const AboutIndex = function(){
 
     return(
         <>
-        <BreadCrumb text='about us' roottext='home'></BreadCrumb>
+        <BreadCrumb title='about us' text='about us' roottext='home'></BreadCrumb>
         <Trust></Trust>
         <Stexc></Stexc>
         <Investcrypto></Investcrypto>
