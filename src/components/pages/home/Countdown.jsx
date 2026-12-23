@@ -37,7 +37,7 @@ let calculateTime = function(){
 
     return(
         <>
-        <div className="py-7 px-26 bg-blue2/33 text-center rounded-xl">
+        <div className="py-7 px-16 bg-blue2/33 text-center rounded-xl">
             <h3 className="flex flex-col justify-center items-center gap-6 text-grey2 text-lg  font-bold">Pre-Sale ICO starts in</h3>
             <div className="flex justify-center items-center gap-5">
                 {[
@@ -47,7 +47,7 @@ let calculateTime = function(){
                     {label: 'sec', value: timeLeft.seconds},
                 ].map((item, index)=>{
                     return(
-                        <div key={item.label}>
+                        <div key={item.label} className="flex items-start gap-3">
                         <div className="flex flex-col items-center gap-2">
                             <span className="text-orange1 text-2xl font-bold">
                                 {String(item.value).padStart(2, '0')}

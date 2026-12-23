@@ -1,6 +1,9 @@
 import Img from "../../../ui/Img"
 import Cardimg from '../../../assets/img/cardimg.png'
+import Placeholder from '../../../assets/img/placeholder.png'
 import Para from "../../../ui/Para"
+import Minicounter from "../../common/Minicounter"
+import Btn from "../../../ui/Btn.jsx"
 
 const Sidebar = function(){
 
@@ -26,6 +29,24 @@ const Sidebar = function(){
                         )
                     })
                 }
+            </div>
+            <h4 className="text-black1 text-xl font-monts font-bold capitalize">categories:</h4>
+            <div className="w-full flex flex-col items-start gap-10">
+                {
+                    [0,1,2,3].map((i)=>{
+                        return(
+                        <div key={i} className="w-full flex justify-between items-center">
+                            <h5 className="text-black1 font-monts font-bold leading-6 tracking-tight">Best Crypto & Blockchain Now</h5>
+                            <span className="text-blue4 font-lato font-bold">(19)</span>
+                        </div>
+                        )
+                    })
+                }
+            </div>
+            <div className="pb-8 bg-white4/54 flex flex-col items-center gap-5 rounded-xl">
+                <Img src={Placeholder} alt='pic' className='w-86.25 h-61.25 object-contain'></Img>
+                <Minicounter></Minicounter>
+                <Btn text='get pre-sale list'></Btn>
             </div>
         </div>
         </>
