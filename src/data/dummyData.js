@@ -1,5 +1,5 @@
-import { FaCoins, FaLightbulb, FaUserShield, FaFileInvoiceDollar, FaHandHoldingMedical } from "react-icons/fa";
-import { FaMoneyBills } from "react-icons/fa6";
+import { FaCoins, FaLightbulb, FaUserShield, FaFileInvoiceDollar, FaHandHoldingMedical, FaEnvelope, FaPhoneAlt  } from "react-icons/fa";
+import { FaMoneyBills, FaLocationDot  } from "react-icons/fa6";
 import { GiPayMoney } from "react-icons/gi";
 import { AiOutlineStock } from "react-icons/ai";
 import { IoRocket } from "react-icons/io5";
@@ -878,6 +878,29 @@ pricePlans: [
                 text: 'Praesent ultrices tellus sed sapien imperdiet, vel aliquam orci pharetra'
             },
         ]
+    },
+],
+
+contacts: [
+    {
+        id: 1,
+        icon: FaEnvelope,
+        label: 'email',
+        infos1: 'moneersupport@email.com',
+        infos2: 'moneerhr@email.com'
+    },
+    {
+        id: 2,
+        icon: FaPhoneAlt,
+        label: 'phone',
+        infos1: '(+1) 202-555-0134',
+        infos2: '(+1) 123-123-123'
+    },
+    {
+        id: 3,
+        icon: FaLocationDot,
+        label: 'location',
+        infos1: "275 Jimmy Way Copperopolis, California(CA), 95228",
     },
 ]
 }
