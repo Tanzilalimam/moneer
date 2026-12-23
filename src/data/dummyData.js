@@ -51,6 +51,11 @@ navData: [
         label: 'contact us',
         url: '/contact'
     },
+    {
+        id: 7,
+        label: 'portfolio',
+        url: '/portfolio'
+    },
 ],
 
 footData: [
