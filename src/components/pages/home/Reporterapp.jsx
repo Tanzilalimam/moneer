@@ -28,7 +28,7 @@ const Reporterapp = function(){
                         <h5 className="w-42 text-black1 text-lg text-center font-monts font-bold leading-5.5 tracking-[.53px]">The minimal amount that you can invest</h5>
                         <h5 className="w-42 text-black1 text-lg text-center font-monts font-bold leading-5.5 tracking-[.53px]">Get App & Register for an ICO</h5>
                     </div>
-                    <Img src={Appscr} alt='app' className='pl-41'></Img>
+                    <Img src={Appscr} alt='app' className='pr-20'></Img>
                     <div className="flex flex-col items-center gap-5">
                         <h3 className="text-black1 font-monts font-bold tracking-[.07px]">Pre-sale has already started</h3>
                         <p className="w-181.25 text-grey3 text-center font-lato leading-6.5">Vestibulum nec condimentum dolor. Cras viverra arcu nec scelerisque ornare. Quisque ut nulla ac eros egestas sollicitudin. Duis ut urna iaculis, tincidunt dui vitae, scelerisque metus </p>
